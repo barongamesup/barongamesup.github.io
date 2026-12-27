@@ -12,7 +12,7 @@
 <a class="brand" href="../">Baron Mobile Games</a>
 
 <h1>Privacy Policy for Skillforge</h1>
-<p class="meta">Last updated: 9 August 2026</p>
+<p class="meta">Last updated: 27 December 2026</p>
 
 <p>
   Skillforge (“the app”) is a personal-development app published by <strong>Baron Mobile Games</strong>
@@ -23,14 +23,25 @@
 <h2>The short version</h2>
 <p>
   We do not ask you to create an account, and we do not collect or receive any personal
-  information about you ourselves. Your data stays on your device unless you choose to export it yourself. The app does show
+  information about you ourselves. Your data stays on your device unless you choose to export or share it yourself. The optional
+  daily reminder is created on your device, and nothing about it leaves the device. The app does show
   advertisements, and our advertising provider — Google AdMob — collects data to deliver them.
   That is the only data collection involved.
 </p>
 
 <h2>Information stored on your device</h2>
 <p>
-  The app saves the display name you choose during setup, the categories, skills and tasks you create, which tasks you have completed, and your XP total locally on your device.
+  The app saves the following locally on your device:
+</p>
+<ul>
+  <li>the display name you choose during setup;</li>
+  <li>the categories, skills and tasks you create, and the tree packs you add or unlock;</li>
+  <li>which tasks you have completed and on which days, used for your streak, your weekly XP and the activity view;</li>
+  <li>your XP total, and the days you chose to save a streak;</li>
+  <li>whether the daily reminder is on, and at what time;</li>
+  <li>a few counters the app uses to space out full-screen advertisements and the rating request.</li>
+</ul>
+<p>
 </p>
 <p>
   This data is written to your device’s private app storage. It is <strong>not</strong> transmitted
@@ -51,10 +62,49 @@
   data on this device with it. Nothing is uploaded.
 </p>
 
+<h2>Sharing your tree as an image</h2>
+<p>
+  <strong>Share tree</strong> draws a picture of one of your trees on your device and hands it to
+  your device&rsquo;s share sheet. You see a preview first and can hide the skill names. Where the
+  picture goes is your choice; it is not sent to us. Once you share it with another app or service,
+  it is covered by their privacy policy rather than this one.
+</p>
+
+<h2>Daily reminder</h2>
+<p>
+  From version 1.2.0 the app can remind you once a day. The reminder is <strong>off</strong> until
+  you turn it on in <strong>Settings &rarr; Daily reminder</strong>, where you also pick the time.
+  It appears only on days when you have not finished a task yet.
+</p>
+<p>
+  The reminder is a local notification: the app schedules it on your device with Android&rsquo;s own
+  alarm and notification system. It is not a push message. The app does not register with any push
+  service, and no server, ours or anyone else&rsquo;s, is involved in creating, scheduling or showing
+  it. Your reminder setting and your tasks are not sent anywhere. Turning the reminder off cancels
+  it on the device. On Android 13 and later, Android asks for permission to show notifications when
+  you first turn the reminder on.
+</p>
+
+<h2>Rating the app</h2>
+<p>
+  <strong>Settings &rarr; Rate Skillforge</strong>, and an occasional prompt after you have used the
+  app for a while, open Google Play&rsquo;s in-app review. Your rating and any review go to Google
+  Play under your Google account and are governed by
+  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&rsquo;s Privacy Policy</a>.
+  We see only what Google Play shows us and everyone else; the app is not told whether or how you rated it.
+</p>
+
 <h2>Advertising</h2>
 <p>
-  Skillforge is free and is funded by advertising. We use <strong>Google AdMob</strong> to display
-  a banner on the main screen and an occasional full-screen advertisement after a task is completed.
+  Skillforge is free and is funded by advertising. We use <strong>Google AdMob</strong> to display:
+</p>
+<ul>
+  <li>a banner on some screens (Profile, Settings and the skill editor), but not on the skill tree;</li>
+  <li>an occasional full-screen advertisement after a task is completed;</li>
+  <li>from version 1.2.0, a video advertisement you can choose to watch to unlock a tree pack or to
+    save a streak. It plays only when you tap the button that asks for it.</li>
+</ul>
+<p>
 </p>
 <p>
   To serve and measure these advertisements, Google may collect and process information such as:
@@ -100,10 +150,14 @@
 <div class="scroll">
 <table>
   <tr><th>Permission</th><th>Why</th></tr>
-  <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Downloading advertisements</td></tr>
-  <tr><td><code>AD_ID</code></td><td>Access to the advertising ID, used by AdMob as described above</td></tr>
-  <tr><td><code>VIBRATE</code></td><td>Haptic feedback</td></tr>
-  <tr><td><code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code> (Android 12 and older only)</td><td>Saving and reading a backup file you create yourself</td></tr>
+  <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Downloading advertisements. Nothing else in the app uses the network</td></tr>
+  <tr><td><code>AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code></td><td>Access to the advertising ID and to Android&rsquo;s ad-measurement APIs, used by Google AdMob as described above. Added by the advertising library, not by the app itself</td></tr>
+  <tr><td><code>POST_NOTIFICATIONS</code></td><td>Showing the daily reminder, if you turn it on (from version 1.2.0). Requested when you first turn the reminder on, not at install</td></tr>
+  <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Re-arming your daily reminder after your phone restarts (from version 1.2.0). Added by the notification library. It carries no data anywhere</td></tr>
+  <tr><td><code>VIBRATE</code></td><td>Haptic feedback when you complete a task, and letting the reminder vibrate if your phone&rsquo;s notification settings call for it</td></tr>
+  <tr><td><code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code></td><td>Declared for Android 12 and older only; Android 13 and later never ask for them. Used only for a backup file you create or pick yourself</td></tr>
+  <tr><td><code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code></td><td>Letting background work finish while the screen is off. Added by the advertising library and the Android work scheduler it uses. They carry no data of yours anywhere</td></tr>
+  <tr><td><code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td><td>An internal permission the Android support library defines for the app&rsquo;s own use. No other app can hold it</td></tr>
 </table>
 </div>
 <p>
