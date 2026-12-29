@@ -25,7 +25,7 @@
 <body>
 
 <h1>Privacy Policy for SymptoMap</h1>
-<p class="meta">Last updated: 13 September 2026</p>
+<p class="meta">Last updated: 29 December 2026</p>
 
 <p>
   SymptoMap (&ldquo;the app&rdquo;) is a private symptom diary built around a map
@@ -50,11 +50,12 @@
 <div class="scroll">
 <table>
   <tr><th>What</th><th>Why</th></tr>
-  <tr><td>Your profile: the name you want to be called by, and which body map to show (male or female)</td><td>Greeting you, and drawing the right body map</td></tr>
+  <tr><td>Your profile: an optional name for your report, and which body map to show (male or female)</td><td>Greeting you, naming your report, and drawing the right body map</td></tr>
   <tr><td>Your symptoms: the body area and side, or an overall symptom such as fatigue, sleep, nausea or fever; an optional type (pain, stiffness, numbness or tingling); each severity rating from 0 to 5; an optional note; the time of day; the date and time you logged it; and whether the symptom is still active or has passed</td><td>The diary itself &mdash; your history, insights, patterns and report are built from these</td></tr>
   <tr><td>Daily check-ins: whether you marked a day as all good, or logged something that day</td><td>Counting good days and keeping your streak</td></tr>
   <tr><td>Your progress: experience points, level, current and longest streak, streak-freeze tokens and earned badges</td><td>Showing your progress in the app</td></tr>
-  <tr><td>Your reminder settings: whether the daily reminder is on, and at what hour</td><td>Scheduling the reminder</td></tr>
+  <tr><td>What you mark about your day, medicines you choose to record, appointments and your questions for them</td><td>Your own records: shown to you, and in a PDF only if you include them</td></tr>
+  <tr><td>Your settings: whether the daily reminder is on and at what hour, whether streaks and levels are shown, and which one-time notices you have seen</td><td>Running the app the way you set it up</td></tr>
 </table>
 </div>
 <p>
@@ -65,11 +66,12 @@
   deletes all of it permanently.
 </p>
 <p>
-  One thing sits outside the app: if you have turned on Android&rsquo;s own device
-  backup, Android may include the app&rsquo;s data in the backup it keeps in your
-  Google account, so that your diary can be restored on a new phone. That backup
-  is made and managed by Android and Google on your behalf; we cannot access it.
-  You can turn device backup off in your phone&rsquo;s backup settings.
+  SymptoMap does not take part in Android&rsquo;s automatic backup (from version
+  1.1.0). You can save a backup file yourself from <em>Profile</em>. The file
+  contains everything you recorded and is not encrypted, so keep it somewhere
+  private. We never receive it. Copies made by earlier versions may remain in your
+  Google account until Android replaces or removes them; you can delete them in
+  your Google account settings.
 </p>
 
 <h2>Your health information is never used for advertising</h2>
@@ -88,18 +90,20 @@
 
 <h2>Notifications</h2>
 <p>
-  The app has one notification: a daily reminder to check in. It is on by default
-  at 20:00, and you can change the hour or turn it off in <em>Profile</em>. On
-  Android 13 and later, your phone asks for permission to show notifications when
-  you finish setting up the app; if you do not allow it, no reminder is shown.
+  Reminders are off until you turn them on (they stay on if you already used them
+  before version 1.1.0). An optional appointment reminder can be shown the day
+  before. Neither shows what you have logged. On Android 13 and later, your phone
+  asks for permission to show notifications only when you turn a reminder on; if
+  you do not allow it, no reminder is shown.
 </p>
 <p>
   The reminder is scheduled <strong>locally on your phone</strong>. It is not a
   push message: nothing is sent from a server, and no one is told that a reminder
-  fired or whether you acted on it. It greets you by the name you entered, and
-  like any notification it may appear on your lock screen &mdash; but it never
-  contains anything you have logged. Turning the reminder off, or deleting all
-  your data, cancels it.
+  fired or whether you acted on it. The daily reminder may greet you by the name
+  you entered; the appointment reminder only says that something is planned
+  tomorrow. Like any notification they may appear on your lock screen &mdash; but
+  they never contain anything you have logged. Turning a reminder off, removing
+  the appointment, or deleting all your data cancels it.
 </p>
 
 <h2>The report you can share</h2>
@@ -108,20 +112,22 @@
   you tap <em>Share PDF</em>, the app turns that summary into a PDF on your phone
   and opens Android&rsquo;s share sheet. The report then goes only where you send
   it &mdash; an email, a messaging app, a file &mdash; and that destination&rsquo;s
-  own privacy practices apply to it. It contains your name, the period covered, the
-  symptoms and body areas you logged with their severity and duration, and your
-  notes. We never receive a copy.
+  own privacy practices apply to it. It contains your name if you entered one, the
+  period covered, and the symptoms and body areas you logged with their severity
+  and duration. You choose whether notes, questions, day factors and medicines are
+  included. They are left out unless you switch them on. We never receive a copy.
 </p>
 <p>
-  Each PDF you create is kept in the app&rsquo;s private temporary storage (its
-  cache) until Android clears it, or until you uninstall the app or clear its
-  storage.
+  Each PDF or backup file you create is kept in the app&rsquo;s private temporary
+  storage (its cache) only until the next time you open the app, so the app you
+  shared it with can finish reading it; then the app deletes it.
 </p>
 
 <h2>Deleting your data</h2>
 <p>
   <em>Profile &rarr; Clear all data</em> deletes all your symptoms, history,
-  check-ins, progress and profile at once, and cancels the reminder. It cannot be
+  check-ins, day marks, medicines, appointments, progress and profile at once, and
+  cancels both reminders. It cannot be
   undone. Uninstalling the app, or clearing its storage from your device settings
   (<em>Settings &rarr; Apps &rarr; SymptoMap &rarr; Storage &rarr; Clear data</em>),
   removes everything, including any report PDFs still in the cache.
@@ -129,17 +135,16 @@
 <p>
   Because we keep nothing anywhere else, that is a complete deletion &mdash; there
   is no copy on a server for us to remove, and nothing for you to request from us.
-  A device backup you have turned on in Android is kept in your own Google account,
-  as described above.
+  A backup file you saved yourself stays wherever you put it; delete it there.
 </p>
 
 <h2>Advertising</h2>
 <p>
   SymptoMap is free and is funded by advertising. We use <strong>Google
   AdMob</strong> to display a banner on the <em>Insights</em> and
-  <em>Profile</em> screens, and an occasional full-screen advertisement after you
-  save a log &mdash; at most once per app session, and never before your third log
-  of that session. Nothing in the app is locked behind an advertisement.
+  <em>Profile</em> screens. Occasional full-screen ads can appear a moment after a
+  saved entry is confirmed, at most once a day, and never after you record a
+  severe symptom. Nothing in the app is locked behind an advertisement.
 </p>
 <p>
   The app requests <strong>non-personalised advertisements only</strong>, for
@@ -156,7 +161,7 @@
   <tr><td>Device information (model, operating system, language, screen size)</td><td>Selecting an advertisement that fits your device</td></tr>
   <tr><td>Approximate location, derived from your IP address</td><td>Serving region-appropriate advertisements and applying local law</td></tr>
   <tr><td>Interaction data: app launches, taps, and views of advertisements</td><td>Measuring advertisement performance and preventing fraud</td></tr>
-  <tr><td>Diagnostic data about the app and the advertising library, such as launch time and responsiveness</td><td>Keeping advertisements working reliably</td></tr>
+  <tr><td>Diagnostic data about the app and the advertising library, such as crash logs, launch time and responsiveness</td><td>Keeping advertisements working reliably</td></tr>
 </table>
 </div>
 <p>
@@ -196,9 +201,9 @@
   <tr><th>Permission</th><th>Why</th></tr>
   <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Downloading advertisements. Nothing else in the app uses the network</td></tr>
   <tr><td><code>AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code></td><td>Access to the advertising ID and to Android&rsquo;s ad-measurement APIs, used by Google AdMob as described above. Added by the advertising library, not by the app itself</td></tr>
-  <tr><td><code>POST_NOTIFICATIONS</code></td><td>Showing the daily reminder. Requested when you finish setting up the app, because the reminder is on by default</td></tr>
-  <tr><td><code>VIBRATE</code></td><td>Letting the reminder vibrate, if your phone&rsquo;s notification settings call for it</td></tr>
-  <tr><td><code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code></td><td>Delivering the reminder reliably: re-arming it after your phone restarts, and letting scheduled work finish while the screen is off. Added by the notification and advertising libraries. They carry no data anywhere</td></tr>
+  <tr><td><code>POST_NOTIFICATIONS</code></td><td>Showing the reminders you turn on. Requested only when you turn one on</td></tr>
+  <tr><td><code>VIBRATE</code></td><td>Letting a reminder vibrate, if your phone&rsquo;s notification settings call for it</td></tr>
+  <tr><td><code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code></td><td>Delivering reminders reliably: re-arming it after your phone restarts, and letting scheduled work finish while the screen is off. Added by the notification and advertising libraries. They carry no data anywhere</td></tr>
   <tr><td><code>com.google.android.c2dm.permission.RECEIVE</code></td><td>Added by the notification library so that apps can receive push messages. SymptoMap never registers for push messages, so nothing is ever received through it</td></tr>
   <tr><td><code>READ_APP_BADGE</code> and the icon-badge permissions of several phone makers (Samsung, Huawei, OPPO, HTC, Sony and others)</td><td>Added by the notification library so that apps can show a number on their icon. SymptoMap never sets one</td></tr>
   <tr><td><code>BIND_GET_INSTALL_REFERRER_SERVICE</code></td><td>Added by a system library that can tell an app how it was installed. SymptoMap never reads it</td></tr>
@@ -208,7 +213,9 @@
 <p>
   That is the complete list, read out of the release build rather than written
   from memory. The app does not request access to your contacts, camera,
-  microphone, location, photos or files.
+  microphone, location, photos or files. Saving or restoring a backup file goes
+  through Android&rsquo;s own share sheet and file picker, so the app needs no
+  storage permission and sees only the file you choose.
 </p>
 
 <h2>Analytics and crash reporting</h2>
